@@ -71,6 +71,57 @@ export default function About() {
       <div className="pt-[1px]">
         <ul className="flex flex-wrap">
           <WorkItem
+            name="Colossus"
+            href="https://www.colossus.com/"
+            categories={[
+              categories.wordpress,
+              categories.react,
+              categories.shopify,
+            ]}
+          />
+          <WorkItem
+            name="Education.org"
+            href="https://education.org/"
+            categories={[
+              categories.nextjs,
+              categories.react,
+              categories.payload,
+            ]}
+          />
+          <WorkItem
+            name="Astera"
+            href="https://www.astera.org/"
+            categories={[
+              categories.wordpress,
+            ]}
+          />
+          <WorkItem
+            name="Pledge 1%"
+            href="https://www.pledge1percent.org/"
+            categories={[
+              categories.wordpress,
+              categories.react,
+            ]}
+          />
+          <WorkItem
+            name="Alma"
+            href="https://alma-aldgate.co.uk/"
+            categories={[
+              categories.nextjs,
+              categories.react,
+              categories.payload,
+            ]}
+          />
+          <WorkItem
+            name="Signal Box Yard"
+            href="https://signalboxyard.com/"
+            categories={[
+              categories.nextjs,
+              categories.react,
+              categories.payload,
+            ]}
+          />
+          <WorkItem
             name="Park Square"
             href="https://parksqmk.co.uk/"
             categories={[
@@ -116,7 +167,7 @@ export default function About() {
             href="https://www.law-ai.org/"
             categories={[categories.wordpress]}
           />
-          <WorkItem
+          {/* <WorkItem
             name="World's Fair"
             href="https://worldsfair.co/"
             categories={[
@@ -125,7 +176,7 @@ export default function About() {
               categories.headless,
               categories.wordpress,
             ]}
-          />
+          /> */}
           <WorkItem
             name="Emigrant Bank Fine Art"
             href="https://emigrantbankfineart.com/"
@@ -158,7 +209,7 @@ export default function About() {
           />
           <WorkItem
             name="Visa Limbo"
-            href="https://www.visalimbo.org/"
+            // href="https://www.visalimbo.org/"
             categories={[categories.nextjs]}
           />
           <WorkItem
@@ -183,7 +234,7 @@ export default function About() {
           />
           <WorkItem
             name="Federation of American Scientists"
-            href="https://ifp.org/"
+            href="https://fas.org/"
             categories={[categories.wordpress]}
           />
           <WorkItem
