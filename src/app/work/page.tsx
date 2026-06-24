@@ -104,12 +104,22 @@ export default function About() {
             ]}
           />
           <WorkItem
-            name="Alma"
+            name="ALMA"
             href="https://alma-aldgate.co.uk/"
             categories={[
               categories.nextjs,
               categories.react,
               categories.payload,
+            ]}
+          />
+          <WorkItem
+            name="Works in Progress"
+            href="https://worksinprogress.co/"
+            categories={[
+              categories.gatsby,
+              categories.react,
+              categories.headless,
+              categories.wordpress,
             ]}
           />
           <WorkItem
@@ -207,11 +217,11 @@ export default function About() {
             href="https://www.longview.org/"
             categories={[categories.wordpress]}
           />
-          <WorkItem
+          {/* <WorkItem
             name="Visa Limbo"
-            // href="https://www.visalimbo.org/"
+            href="https://www.visalimbo.org/"
             categories={[categories.nextjs]}
-          />
+          /> */}
           <WorkItem
             name="GMT London"
             href="https://gmtlondon.com/"
@@ -221,16 +231,6 @@ export default function About() {
             name="Kampus"
             href="https://www.kampus-mcr.co.uk/"
             categories={[categories.wordpress]}
-          />
-          <WorkItem
-            name="Works in Progress"
-            href="https://worksinprogress.co/"
-            categories={[
-              categories.gatsby,
-              categories.react,
-              categories.headless,
-              categories.wordpress,
-            ]}
           />
           <WorkItem
             name="Federation of American Scientists"
