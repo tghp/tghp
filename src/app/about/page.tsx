@@ -1,5 +1,5 @@
-import * as Main from "@/components/Main";
-import { Divider } from "@/components/Divider";
+import * as Main from '@/components/Main';
+import { Divider } from '@/components/Divider';
 
 export default function About() {
   return (
@@ -34,7 +34,7 @@ export default function About() {
         </Main.OverCanvas>
         <Divider />
         <Main.OverCanvas className="py-12 [font-stretch:130%] font-light">
-          <div className="prose prose-base prose-sm max-w-[65rem] italic">
+          <div className="prose prose-base prose-sm max-w-[65rem] italic select-text">
             Company Registration: 07378807
             <br />
             VAT number: GB111850842
