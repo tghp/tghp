@@ -282,7 +282,6 @@ export default function About() {
           />
           <WorkItem
             name="PCB Byrne"
-            href="https://www.pcb-byrne.com/"
             categories={[categories.wordpress]}
           />
           <WorkItem
