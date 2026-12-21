@@ -116,7 +116,7 @@ export default function About() {
             name="Works in Progress"
             href="https://worksinprogress.co/"
             categories={[
-              categories.gatsby,
+              categories.astro,
               categories.react,
               categories.headless,
               categories.wordpress,
